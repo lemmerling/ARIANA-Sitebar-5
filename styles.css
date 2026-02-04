@@ -1,0 +1,270 @@
+ * { 
+    margin:0; 
+    padding:0; 
+    box-sizing:border-box; 
+}
+
+.banner {
+    cursor: pointer;
+    width: 500px;
+    height: 1000px;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    background-image: url("media/background.webp");
+}
+
+.svg-rotator {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  animation: svg-rotator 7.5s ease-in-out forwards;
+  animation-delay: 0.8s;
+  transform-origin: 250px 100px;
+}
+
+@keyframes svg-rotator {
+  0% { transform: rotate(0) scale(1)}
+  10% { transform: rotate(2deg) scale(1.01)}
+  20% { transform: rotate(-3deg)scale(1)}
+  40% { transform: rotate(-5deg) scale(1.01)}
+  50% { transform: scale(1)}
+  60% { transform: rotate(0) scale(1.01)}
+  80% { transform: rotate(5deg) scale(0.95)}
+  100% { transform: rotate(0) scale(1)}
+}
+
+svg {
+    position: absolute;
+    top: -70px; left: 160px;
+    width: 35%;
+    height: 35%;
+    animation: svg-rotate 8.5s ease-in-out forwards;
+    animation: svg-anm 1s ease-in-out forwards 9.5s;
+}
+
+@keyframes svg-anm {
+  0% { transform: translateY(0) translateX(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-45px) translateX(122px) scale(0.3); opacity: 1; }
+}
+
+/*-------------------------- BUTTON ------------------------*/
+
+.button {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: button-anm 1.6s ease-in-out infinite;
+  opacity: 1;
+  transform-origin: 250px 380px;
+}
+
+@keyframes button-anm {
+  0% { transform: scale(1)}
+  50% { transform: scale(1.03)}
+}
+
+/*-------------------------- EVENT ------------------------*/
+
+.event {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: event-anm 2s ease-out forwards;
+  animation-delay: 0.5s;
+  opacity: 0;
+}
+
+@keyframes event-anm {
+  0% { transform: translateX(-300px); filter: blur(5px); opacity: 1; }
+  50% { transform: translateX(0); filter: blur(1px); opacity: 1;}
+  90% { transform: translateX(0); filter: blur(0); opacity: 1;}
+  100% { transform: translateX(0); filter: blur(0); opacity: 1;}
+}
+
+/*-------------------------- GALA ------------------------*/
+
+.gala {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: gala-anm 2s ease-out forwards;
+  animation-delay: 2.0s;
+  opacity: 0;
+}
+
+@keyframes gala-anm {
+  0% { transform: translateX(-300px); filter: blur(5px); opacity: 1; }
+  50% { transform: translateX(0); filter: blur(1px); opacity: 1;}
+  90% { transform: translateX(0); filter: blur(0); opacity: 1;}
+  100% { transform: translateX(0); filter: blur(0); opacity: 1;}
+}
+
+/*-------------------------- JUBILAEUM ------------------------*/
+
+.jubilaeum {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: gala-anm 2s ease-out forwards;
+  animation-delay: 3.5s;
+  opacity: 0;
+}
+
+@keyframes gala-anm {
+  0% { transform: translateX(-300px); filter: blur(5px); opacity: 1; }
+  50% { transform: translateX(0); filter: blur(1px); opacity: 1;}
+  90% { transform: translateX(0); filter: blur(0); opacity: 1;}
+  100% { transform: translateX(0); filter: blur(0); opacity: 1;}
+}
+
+/*-------------------------- TAGUNG ------------------------*/
+
+.tagung {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: tagung-anm 2s ease-out forwards;
+  animation-delay: 5s;
+  opacity: 0;
+}
+
+@keyframes tagung-anm {
+  0% { transform: translateX(300px); filter: blur(5px); opacity: 1; }
+  50% { transform: translateX(0); filter: blur(1px); opacity: 1;}
+  90% { transform: translateX(0); filter: blur(0); opacity: 1;}
+  100% { transform: translateX(0); filter: blur(0); opacity: 1;}
+}
+
+/*-------------------------- SEMINAR ------------------------*/
+
+.seminar {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: seminar-anm 2s ease-out forwards;
+  animation-delay: 6.5s;
+  opacity: 0;
+}
+
+@keyframes seminar-anm {
+  0% { transform: translateX(300px); filter: blur(5px); opacity: 1; }
+  50% { transform: translateX(0); filter: blur(1px); opacity: 1;}
+  90% { transform: translateX(0); filter: blur(0); opacity: 1;}
+  100% { transform: translateX(0); filter: blur(0); opacity: 1;}
+}
+
+/*-------------------------- HOCHZEIT ------------------------*/
+
+.hochzeit {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: hochzeit-anm 2s ease-out forwards;
+  animation-delay: 8s;
+  opacity: 0;
+}
+
+@keyframes hochzeit-anm {
+  0% { transform: translateX(300px); filter: blur(5px); opacity: 1; }
+  50% { transform: translateX(0); filter: blur(1px); opacity: 1;}
+  90% { transform: translateX(0); filter: blur(0); opacity: 1;}
+  100% { transform: translateX(0); filter: blur(0); opacity: 1;}
+}
+
+/*-------------------------- ARIANA ------------------------*/
+
+.reveal {
+  position: absolute; 
+  width: 500px;            
+  height: 1000px;         
+  overflow: hidden;        
+}
+
+.ariana {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  clip-path: inset(0 0 0 90%); 
+  animation: reveal-anm 2s ease-out forwards;
+  animation-delay: 10.2s;
+}
+
+@keyframes reveal-anm {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/*-------------------------- WANDELBAR ------------------------*/
+
+.wandelbar {
+  position: absolute;
+  left: -9px;
+  width: 100%;
+  opacity: 100%;
+  animation: wandelbar-anm 2s ease-in-out forwards;
+  animation-delay: 11s;
+  opacity: 0;
+}
+
+@keyframes wandelbar-anm {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/*-------------------------- CHECKMARKS ------------------------*/
+
+.checkmark1 {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: checkmark-anm 1s ease-in-out forwards 1.5s;
+  opacity: 0;
+}
+
+.checkmark2 {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: checkmark-anm 1s ease-in-out forwards 3s;
+  opacity: 0;
+}
+
+.checkmark6 {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: checkmark-anm 2s ease-in-out forwards 4.5s;
+  opacity: 0;
+}
+
+.checkmark3 {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: checkmark-anm 1s ease-in-out forwards 6s;
+  opacity: 0;
+}
+
+.checkmark4 {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: checkmark-anm 2s ease-in-out forwards 7.5s;
+  opacity: 0;
+}
+
+.checkmark5 {
+  position: absolute;
+  width: 100%;
+  opacity: 100%;
+  animation: checkmark-anm 2s ease-in-out forwards 9s;
+  opacity: 0;
+}
+
+@keyframes checkmark-anm {
+  0% {opacity: 0}
+  100% {opacity: 1}
+}
